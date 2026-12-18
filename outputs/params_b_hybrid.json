@@ -1,0 +1,11 @@
+{
+  "model": "b_hybrid",
+  "source": "b_pretrained",
+  "mode": "grabcut",
+  "params": {
+    "fg_thresh": 0.85,
+    "bg_thresh": 0.1
+  },
+  "val_iou": 0.9524175033875193,
+  "val_dice": 0.9710949722778225
+}

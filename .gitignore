@@ -1,0 +1,24 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# dane: pobierane automatycznie przez src.data.download_dataset()
+data/
+
+# ciezkie maski predykcji i prawdopodobienstwa; zostaja lekkie JSON/CSV i wykresy
+outputs/masks/
+outputs/smoke/
+
+# duze archiwa
+*.tar.gz
+*.zip
+
+# sprzatanie po systemie i narzedziach
+*.cache
+.claude/
+Thumbs.db
+.DS_Store
+*.pdf
+# prezentacja: tylko lokalnie
+presentation/

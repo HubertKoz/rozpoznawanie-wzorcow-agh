@@ -1,0 +1,9 @@
+{
+  "model": "a_baseline",
+  "params": {
+    "margin": 0.05,
+    "iters": 3
+  },
+  "split": "val",
+  "val_iou": 0.636356296279925
+}

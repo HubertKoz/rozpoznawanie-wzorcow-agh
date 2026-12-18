@@ -1,0 +1,35 @@
+[project]
+name = "lab6"
+version = "0.1.0"
+description = "Lab A i Lab B: segmentacja zwierzat domowych (Oxford-IIIT Pet)"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "torch==2.11.0",
+    "torchvision==0.26.0",
+    "opencv-python",
+    "scikit-image",
+    "scikit-learn",
+    "scipy",
+    "numpy",
+    "pandas",
+    "matplotlib",
+    "pillow",
+    "joblib",
+    "tqdm",
+    "ipykernel",
+    "nbformat",
+    "nbclient",
+]
+
+[tool.uv]
+package = false
+
+# torch z CUDA 12.8 (RTX 4060); zwykly PyPI daje na Windows wersje CPU
+[tool.uv.sources]
+torch = { index = "pytorch-cu128" }
+torchvision = { index = "pytorch-cu128" }
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true

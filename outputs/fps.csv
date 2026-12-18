@@ -1,0 +1,9 @@
+model,label,device,n,fps
+a_baseline,A1 bazowy,cpu,30,1.6825174108117555
+a_improved,A2 ulepszony,cpu,30,0.6049475209548414
+b_pretrained,B1 gotowa siec,cpu,30,0.8703055977142069
+b_hybrid,B2 hybryda,cpu,30,0.65948346287585
+b_pretrained,B1 gotowa siec,cuda,30,0.21327716617543052
+b_hybrid,B2 hybryda,cuda,30,2.2822538324556016
+b_finetuned,B3 douczony,cpu,30,3.314785341465159
+b_finetuned,B3 douczony,cuda,30,28.145704686437128
